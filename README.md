@@ -1,2 +1,2 @@
 # Level Up Java
-This repo contains DSA problems completed using Java.
+Mastering concepts of Java one problem at a time.
